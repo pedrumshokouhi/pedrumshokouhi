@@ -1,8 +1,50 @@
 # Pedrum Shokouhi
 
-Builder by instinct, endlessly curious about technology and obsessed with how companies get built, funded, and run.
+I'm obsessed with how companies get built, funded, and run. So I write about them, take apart their strategy like an investor, and build my own.
 
-I write essays and build products. I designed and built every app and tool below.
+**[Website](https://pedrumshokouhi.com)** · [Investing](https://pedrumshokouhi.com/investing) · [Research](https://pedrumshokouhi.com/research) · [Case studies](https://work.pedrumshokouhi.com) · [LinkedIn](https://www.linkedin.com/in/pedrumshokouhi/)
+
+## Apps
+
+<p>
+  <a href="https://apps.apple.com/us/app/between-private-messenger/id6825619261"><img src="assets/icons/between.png" width="72" height="72" alt="Between"></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/rekeep-clipboard-manager/id6823387644"><img src="assets/icons/rekeep.png" width="72" height="72" alt="Rekeep"></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/final-table-strategy-puzzles/id6814871151"><img src="assets/icons/finaltable.png" width="72" height="72" alt="Final Table"></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/vantage-markets-and-world/id6826626046"><img src="assets/icons/vantage.png" width="72" height="72" alt="Vantage"></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/dusk-fasting-timer/id6830488017"><img src="assets/icons/dusk.png" width="72" height="72" alt="Dusk"></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/casecrush-case-interview-prep/id6841656596"><img src="assets/icons/casecrush.png" width="72" height="72" alt="CaseCrush"></a>
+</p>
+
+I designed and built each one. All are free.
+
+| App | What it does | Get it |
+|---|---|---|
+| **Between** | Private messenger for iPhone and iPad. End-to-end encrypted with MLS (RFC 9420), and the relay only forwards sealed envelopes. No phone number needed.<br><sub>Rust · OpenMLS · SwiftUI · Cloudflare Workers</sub> | [App&nbsp;Store](https://apps.apple.com/us/app/between-private-messenger/id6825619261) |
+| **Rekeep** | Clipboard manager for Mac, iPhone and iPad on one shared engine. Searches 50,000 clips in under 130 ms. No account, and clips never leave the device.<br><sub>Swift · SwiftUI</sub> | [App&nbsp;Store](https://apps.apple.com/us/app/rekeep-clipboard-manager/id6823387644)<br>[Code](https://github.com/pedrumshokouhi/rekeep) |
+| **Final Table** | Strategy puzzle game for iOS with 100 card scenarios that scores the decision, not the luck. Exact enumeration for heads-up spots and bit-identical Monte Carlo on every device.<br><sub>Swift · SwiftData</sub> | [App&nbsp;Store](https://apps.apple.com/us/app/final-table-strategy-puzzles/id6814871151)<br>[Code](https://github.com/pedrumshokouhi/finaltable) |
+| **Vantage** | Personal command center for iPhone, iPad and Mac. What changed in the world, how it affects your money and plans, what deserves attention, and what you are overlooking.<br><sub>SwiftUI · Cloudflare Workers · D1</sub> | [App&nbsp;Store](https://apps.apple.com/us/app/vantage-markets-and-world/id6826626046)<br>[Earlier&nbsp;web&nbsp;version](https://github.com/pedrumshokouhi/vantage) |
+| **Dusk** | Intermittent fasting tracker for iPhone and Apple Watch, with hour-by-hour notes, widgets and a Live Activity. No account, no ads, no tracking.<br><sub>Swift · SwiftUI</sub> | [App&nbsp;Store](https://apps.apple.com/us/app/dusk-fasting-timer/id6830488017) |
+| **CaseCrush** | Case interview practice for iPhone and iPad in a few minutes a day: lessons, drills that never repeat, mini-games and full cases. Works offline.<br><sub>SwiftUI</sub> | [App&nbsp;Store](https://apps.apple.com/us/app/casecrush-case-interview-prep/id6841656596) |
+| **Isle** | A small island at the top of the Mac screen for music, calendar, timers and files. macOS 15 or later. | [Download](https://isle.pedrumshokouhi.com) |
+
+## Investing, research and writing
+
+- **[Investing](https://pedrumshokouhi.com/investing):** 177 public companies valued from their filings, each with a reverse DCF, three cases and a margin-of-safety price. Also [private companies](https://pedrumshokouhi.com/investing/private) and [who owns whom](https://pedrumshokouhi.com/investing/stakes).
+- **[Research](https://pedrumshokouhi.com/research):** 42 deep dives on the technologies, markets and forces shaping the next decade. Each starts from first principles.
+- **Essays:** 15 on [pedrumshokouhi.com](https://pedrumshokouhi.com), including [A Hundred and Fifteen Percent](https://pedrumshokouhi.com/writing/a-hundred-and-fifteen-percent), [The Referee Wears the Home Team's Jersey](https://pedrumshokouhi.com/writing/the-referee-wears-the-home-teams-jersey) and [The Intention Economy](https://pedrumshokouhi.com/writing/the-intention-economy).
+
+## Open source tools
+
+Four command-line tools: two for AI agents, two for company finance. Each is tested Python with no dependencies outside the standard library.
+
+| Tool | What it does |
+|---|---|
+| [agentprobe](https://github.com/pedrumshokouhi/agentprobe) | Maps a chat agent you do not control by talking to it. Sends 63 ordinary prompts, then reports identity, system-prompt shape, refusal boundaries, injection resistance, leakage and cost. |
+| [flightrecorder](https://github.com/pedrumshokouhi/flightrecorder) | Sits between an agent and any stdio MCP server. Enforces a policy before each call and records every message to a tamper-evident ledger. Replays and diffs runs. |
+| [capstack](https://github.com/pedrumshokouhi/capstack) | Cap tables as code. SAFEs, notes, pools and priced rounds live in a text file. Conversion math matches the YC post-money SAFE. Shows dilution diffs and the exit waterfall. |
+| [intrinsic](https://github.com/pedrumshokouhi/intrinsic) | Values any listed US company from its SEC filings. Ten years of audited numbers, a DCF with scenarios, a reverse DCF and multiples. |
+
+Also open: [Machines](https://github.com/pedrumshokouhi/machines), 47 interactive simulations ([play them](https://pedrumshokouhi.com/experiments)), and [an earlier version of my site's source](https://github.com/pedrumshokouhi/pedrumshokouhi.com), with a WebGL renderer written from scratch.
 
 ## Companies
 
@@ -13,37 +55,3 @@ Three companies I started. Full case studies at [work.pedrumshokouhi.com](https:
 | [Megalo](https://megalo.pedrumshokouhi.com) | Fractional ownership of short-term rental homes in Florida, from under $5,000. I raised the capital, bought the homes and shipped an iOS and Android app. | **Bought out by partner investors.** They bought the whole platform in a deal I negotiated and run their own properties on it. |
 | [Nora AI](https://nora.pedrumshokouhi.com) | AI prospecting for wealth managers, built as Apex with two engineers. Version 1 found matching prospects from public signals and wrote the first email. | **Paid pilot, then stopped.** Advisors used it for several months. The banks they work under would not permit it because of risk and liability, so I wound it down. |
 | [NestDrop](https://nestdrop.pedrumshokouhi.com) | Same-day licensed daycare, booked in under 60 seconds with the child's profile sent ahead. 122 parent and daycare interviews in New York and Montreal. | **Launched, then pivoted.** It could not scale. The market was over-regulated, and I saw no way to dominate a market of many small centers built city by city. I pivoted to a larger opportunity and carried the research and the booking flow forward. |
-
-## Apps
-
-| App | What it is | Stack |
-|---|---|---|
-| Between | Private messenger for iPhone and iPad. Messages are end-to-end encrypted with MLS, the IETF standard (RFC 9420), and the relay only forwards sealed envelopes. No phone number needed. In App Review, so the code is not public yet. | Rust, OpenMLS, Swift, SwiftUI, Cloudflare Workers |
-| [Rekeep](https://github.com/pedrumshokouhi/rekeep) | Clipboard manager for Mac, iPhone and iPad, built on one shared Swift engine. Ships with a share extension and a custom keyboard. Searches 50,000 clips in under 130 ms. Free, with no account. Clips never leave the device. On the [App Store](https://apps.apple.com/us/app/rekeep-clipboard-manager/id6823387644). | Swift, SwiftUI |
-| [Final Table](https://github.com/pedrumshokouhi/finaltable) | iOS strategy puzzle game with 100 card scenarios. It scores each decision out of 1,000. The engine solves heads-up spots by exact enumeration, and its Monte Carlo results are bit-identical on every device. The spec was written before the code. On the [App Store](https://apps.apple.com/us/app/final-table-strategy-puzzles/id6814871151). | Swift, SwiftData |
-| [Vantage](https://github.com/pedrumshokouhi/vantage) | Personal command center. Merges 15 live feeds into one morning briefing. Portfolio analytics with hidden-exposure detection, 13F tracking and a scenario lab. Every number is labelled with where it came from. Runs on the Python standard library and SQLite, or on Cloudflare's free tier. | Python, JavaScript, Cloudflare Workers, D1 |
-| [Machines](https://github.com/pedrumshokouhi/machines) | 47 interactive simulations and a WebGL renderer written from scratch. Play them at [pedrumshokouhi.com/experiments](https://pedrumshokouhi.com/experiments) or on [GitHub Pages](https://pedrumshokouhi.github.io/machines/). | HTML, CSS, JavaScript, WebGL |
-| [pedrumshokouhi.com](https://github.com/pedrumshokouhi/pedrumshokouhi.com) | My site. Twelve essays, 25 founder case files and the 47 machines. No framework, no build step. | HTML, CSS, JavaScript, WebGL |
-
-## Tools
-
-Four command-line tools: two for AI agents, two for company finance. Each is tested Python with no dependencies outside the standard library.
-
-| Tool | What it does |
-|---|---|
-| [agentprobe](https://github.com/pedrumshokouhi/agentprobe) | Maps a chat agent you do not control by talking to it. Point it at an endpoint and it sends 63 ordinary prompts, then reports identity, system-prompt shape, refusal boundaries, injection resistance, leakage and cost. |
-| [flightrecorder](https://github.com/pedrumshokouhi/flightrecorder) | Sits between an agent and any stdio MCP server. Enforces a policy before each call and records every message to a tamper-evident ledger. Replays and diffs runs. |
-| [capstack](https://github.com/pedrumshokouhi/capstack) | Cap tables as code. SAFEs, notes, pools and priced rounds live in a text file. Conversion math matches the YC post-money SAFE. Shows dilution diffs and the exit waterfall. |
-| [intrinsic](https://github.com/pedrumshokouhi/intrinsic) | Values any listed US company from its SEC filings. Ten years of audited numbers, a DCF with scenarios, a reverse DCF and multiples. |
-
-## Writing
-
-- [The Intention Economy](https://pedrumshokouhi.com/writing/the-intention-economy)
-- [The Last Interface](https://pedrumshokouhi.com/writing/the-last-interface)
-- [The Referee Wears the Home Team's Jersey](https://pedrumshokouhi.com/writing/the-referee-wears-the-home-teams-jersey)
-
-All twelve are at [pedrumshokouhi.com](https://pedrumshokouhi.com).
-
-## Elsewhere
-
-[pedrumshokouhi.com](https://pedrumshokouhi.com) · [Work](https://work.pedrumshokouhi.com) · [LinkedIn](https://www.linkedin.com/in/pedrumshokouhi/)
